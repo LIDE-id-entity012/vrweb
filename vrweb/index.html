@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Rankuwa | We Walk Together</title>
+    <link rel="stylesheet" href="vrstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-section landing-page">
+        <header>
+            <p class="tagline">WE WALK TOGETHER</p>
+        </header>
+
+        <main class="content" id="main-vision">
+            <h1 class="vision-text">VISION</h1>
+            <h2 class="rankuwa-text">RANKUWA</h2>
+        </main>
+
+        <div class="scroll-indicator" id="scroll-down">
+            <a href="#mission-section">
+                <span>&#8595;</span> </a>
+        </div>
+    </div>
+    
+    <div class="fixed-header" id="secondary-nav">
+        <a href="https://x.com/GENRANKUWA" target="_blank">@GENRANKUWA</a>
+    </div>
+
+    <section class="page-section secondary-page" id="mission-section">
+        <div class="container">
+            <h3>Our Mission and Values</h3>
+            <p>Vision Rankuwa is committed to serving the community through clear leadership, proactive engagement, and sustainable development initiatives.</p>
+            
+            <ul>
+                <li>Integrity and Transparency</li>
+                <li>Community-Centric Approach</li>
+                <li>Sustainable Growth</li>
+            </ul>
+            
+            <a href="#" class="cta-button">Get Involved</a>
+        </div>
+    </section>
+	
+	<section class="page-section secondary-page" id="mission-section">
+        <div class="container">
+            <h3>Our Mission and Values</h3>
+            <p>Vision Rankuwa is committed to serving the community through clear leadership, proactive engagement, and sustainable development initiatives.</p>
+            
+            <ul>
+                <li>Integrity and Transparency</li>
+                <li>Community-Centric Approach</li>
+                <li>Sustainable Growth</li>
+            </ul>
+            
+            <a href="#" class="cta-button">Get Involved</a>
+        </div>
+    </section>
+	
+	<section class="page-section secondary-page" id="mission-section">
+        <div class="container">
+            <h3>Our Mission and Values</h3>
+            <p>Vision Rankuwa is committed to serving the community through clear leadership, proactive engagement, and sustainable development initiatives.</p>
+            
+            <ul>
+                <li>Integrity and Transparency</li>
+                <li>Community-Centric Approach</li>
+                <li>Sustainable Growth</li>
+            </ul>
+            
+            <a href="#" class="cta-button">Get Involved</a>
+        </div>
+    </section>
+	
+	<section class="page-section secondary-page" id="mission-section">
+        <div class="container">
+            <h3>Our Mission and Values</h3>
+            <p>Vision Rankuwa is committed to serving the community through clear leadership, proactive engagement, and sustainable development initiatives.</p>
+            
+            <ul>
+                <li>Integrity and Transparency</li>
+                <li>Community-Centric Approach</li>
+                <li>Sustainable Growth</li>
+            </ul>
+            
+            <a href="#" class="cta-button">Get Involved</a>
+        </div>
+    </section>
+
+    <script>
+        // Scroll-Activated Fixed Header Logic
+        const fixedHeader = document.getElementById('secondary-nav');
+
+        window.addEventListener('scroll', function() {
+            // Get the height of the viewport (the initial landing page)
+            const vh = window.innerHeight;
+            
+            // Show the header if scrolled past the initial page
+            if (window.scrollY > vh - 20) {
+                fixedHeader.style.visibility = 'visible';
+                fixedHeader.style.opacity = '1';
+                fixedHeader.style.transform = 'translateY(0)';
+            } else {
+                // Hide the header
+                fixedHeader.style.visibility = 'hidden';
+                fixedHeader.style.opacity = '0';
+                fixedHeader.style.transform = 'translateY(-60px)';
+            }
+        });
+
+        // Clickable Main Content Scroll Logic
+        document.getElementById('main-vision').addEventListener('click', function() {
+            const missionSection = document.getElementById('mission-section');
+            if (missionSection) {
+                missionSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    </script>
+</body>
+</html>
